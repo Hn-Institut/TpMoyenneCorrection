@@ -1,0 +1,14 @@
+C:\Users\ntran\Desktop\workspace\Git correction\TpMoyenneCorrection\bin\Debug\net10.0\TpMoyenneCorrection.exe
+C:\Users\ntran\Desktop\workspace\Git correction\TpMoyenneCorrection\bin\Debug\net10.0\TpMoyenneCorrection.deps.json
+C:\Users\ntran\Desktop\workspace\Git correction\TpMoyenneCorrection\bin\Debug\net10.0\TpMoyenneCorrection.runtimeconfig.json
+C:\Users\ntran\Desktop\workspace\Git correction\TpMoyenneCorrection\bin\Debug\net10.0\TpMoyenneCorrection.dll
+C:\Users\ntran\Desktop\workspace\Git correction\TpMoyenneCorrection\bin\Debug\net10.0\TpMoyenneCorrection.pdb
+C:\Users\ntran\Desktop\workspace\Git correction\TpMoyenneCorrection\obj\Debug\net10.0\TpMoyenneCorrection.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ntran\Desktop\workspace\Git correction\TpMoyenneCorrection\obj\Debug\net10.0\TpMoyenneCorrection.AssemblyInfoInputs.cache
+C:\Users\ntran\Desktop\workspace\Git correction\TpMoyenneCorrection\obj\Debug\net10.0\TpMoyenneCorrection.AssemblyInfo.cs
+C:\Users\ntran\Desktop\workspace\Git correction\TpMoyenneCorrection\obj\Debug\net10.0\TpMoyenneCorrection.csproj.CoreCompileInputs.cache
+C:\Users\ntran\Desktop\workspace\Git correction\TpMoyenneCorrection\obj\Debug\net10.0\TpMoyenneCorrection.dll
+C:\Users\ntran\Desktop\workspace\Git correction\TpMoyenneCorrection\obj\Debug\net10.0\refint\TpMoyenneCorrection.dll
+C:\Users\ntran\Desktop\workspace\Git correction\TpMoyenneCorrection\obj\Debug\net10.0\TpMoyenneCorrection.pdb
+C:\Users\ntran\Desktop\workspace\Git correction\TpMoyenneCorrection\obj\Debug\net10.0\TpMoyenneCorrection.genruntimeconfig.cache
+C:\Users\ntran\Desktop\workspace\Git correction\TpMoyenneCorrection\obj\Debug\net10.0\ref\TpMoyenneCorrection.dll
